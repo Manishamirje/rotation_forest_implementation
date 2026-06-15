@@ -1,2 +1,2 @@
-# rotation_forest_implementation
+# Rotation Forest Implementation
 Implementation_of_rotation_forest(PCA)
